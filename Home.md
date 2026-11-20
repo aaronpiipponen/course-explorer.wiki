@@ -1,0 +1,1 @@
+course-explorer wiki is hosted on the [the official in-app page](https://course-explorer.duckdns.org/docs)
